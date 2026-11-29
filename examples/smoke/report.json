@@ -1,0 +1,68 @@
+{
+  "config": {
+    "steps": 200,
+    "seed": 42,
+    "window": 8,
+    "width": 32,
+    "heads": 4,
+    "layers": 1,
+    "batch_size": 16,
+    "lr": 0.002
+  },
+  "training_rows": 204,
+  "test_rows": 52,
+  "dimensions": 2,
+  "model_rmse_vector_units": 0.0020971312187612057,
+  "previous_vector_rmse_vector_units": 0.06966407597064972,
+  "history": [
+    {
+      "step": 1,
+      "training_batch_mse": 0.8908118605613708
+    },
+    {
+      "step": 20,
+      "training_batch_mse": 0.015418896451592445
+    },
+    {
+      "step": 40,
+      "training_batch_mse": 0.003622864605858922
+    },
+    {
+      "step": 60,
+      "training_batch_mse": 0.0005184449255466461
+    },
+    {
+      "step": 80,
+      "training_batch_mse": 0.0001352344115730375
+    },
+    {
+      "step": 100,
+      "training_batch_mse": 1.836570299929008e-05
+    },
+    {
+      "step": 120,
+      "training_batch_mse": 6.589623353647767e-06
+    },
+    {
+      "step": 140,
+      "training_batch_mse": 6.170046162878862e-06
+    },
+    {
+      "step": 160,
+      "training_batch_mse": 7.450639714079443e-06
+    },
+    {
+      "step": 180,
+      "training_batch_mse": 5.146005150891142e-06
+    },
+    {
+      "step": 200,
+      "training_batch_mse": 9.304302693635691e-06
+    }
+  ],
+  "torch_version": "2.2.2",
+  "source": {
+    "kind": "synthetic unit-circle vectors; no linguistic meaning",
+    "rows": 256
+  }
+}
